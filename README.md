@@ -102,7 +102,7 @@ Explored datasets for insights and patterns using beginner-friendly tools like E
 ## 🤝 **Let’s Connect**
 
 * 📧 **Email:** *rishimathavanrishimathavan@gmail.com*
-* 💼 **LinkedIn:** *Add your LinkedIn link*
+* 💼 **LinkedIn:** *https://www.linkedin.com/in/rishi-a-3111622a1/*
 * 🖼️ **Portfolio (optional):** *Add portfolio link*
 
 ---
